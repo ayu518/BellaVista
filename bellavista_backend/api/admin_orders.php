@@ -1,0 +1,1 @@
+ Parse error: syntax error, unexpected end of file, expecting variable or "${" or "{$" in Command line code on line 1
